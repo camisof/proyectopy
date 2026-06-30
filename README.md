@@ -1,0 +1,2 @@
+# proyectopy
+gestión de inventario
